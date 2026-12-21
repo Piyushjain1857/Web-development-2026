@@ -1,11 +1,40 @@
-SVD(A = UΣV^T)
-1:Find transpose of A-(A^T)
-2:Calculate(B = A^T × A)
-3:Find Eigenvalues (|A^T A - λI| = 0)
-4:Find Singular Values(σ = √λ)
-5:Find Eigenvectors (V)((A^T A - λI)v = 0)
-Normalize eigenvectors:(v = v / ||v||)
-6:Find (U = (A × v) / σ)
-7:Construct Sigma (Σ)(Same as matrix A exact)
+SVD(A = UΣV^T)|1:Find transpose of A-(A^T)|2:Calculate(B = A^T × A)|3:Find Eigenvalues (|A^T A - λI| = 0)|4:Find Singular Values(σ = √λ)|5:Find Eigenvectors (V)((A^T A - λI)v = 0)|Normalize eigenvectors:(v = v / ||v||)|6:Find (U = (A × v) / σ)|7:Construct Sigma (Σ)(Same as matrix A exact)
 
 
+Step 1: Create the data matrix (X).
+
+Step 2: Calculate the mean of each column.
+
+Formula:
+Mean = Sum of values / Number of values
+
+Step 3: Standardize or center the data.
+
+Formula:
+X_centered = X - Mean
+
+For standardization:
+Z = (X - Mean) / Standard Deviation
+
+Step 4: Calculate covariance matrix.
+
+Formula:
+Cov(X) = (1 / (n-1)) × X_centered^T × X_centered
+
+Step 5: Find eigenvalues and eigenvectors.
+
+Formula:
+|Cov(X) - λI| = 0
+
+Step 6: Sort eigenvalues in descending order.
+
+Largest eigenvalue = Maximum variance.
+
+Step 7: Select principal components.
+
+Choose eigenvectors corresponding to the largest eigenvalues.
+
+Step 8: Calculate transformed data.
+
+Formula:
+PCA Data = X_centered × Eigenvectors
