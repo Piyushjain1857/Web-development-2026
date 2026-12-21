@@ -1,0 +1,11 @@
+SVD(A = UΣV^T)
+1:Find transpose of A-(A^T)
+2:Calculate(B = A^T × A)
+3:Find Eigenvalues (|A^T A - λI| = 0)
+4:Find Singular Values(σ = √λ)
+5:Find Eigenvectors (V)((A^T A - λI)v = 0)
+Normalize eigenvectors:(v = v / ||v||)
+6:Find (U = (A × v) / σ)
+7:Construct Sigma (Σ)(Same as matrix A exact)
+
+
