@@ -1,40 +1,9 @@
 SVD(A = UΣV^T)|1:Find transpose of A-(A^T)|2:Calculate(B = A^T × A)|3:Find Eigenvalues (|A^T A - λI| = 0)|4:Find Singular Values(σ = √λ)|5:Find Eigenvectors (V)((A^T A - λI)v = 0)|Normalize eigenvectors:(v = v / ||v||)|6:Find (U = (A × v) / σ)|7:Construct Sigma (Σ)(Same as matrix A exact)
 
 
-Step 1: Create the data matrix (X).
 
-Step 2: Calculate the mean of each column.
 
-Formula:
-Mean = Sum of values / Number of values
+QR(A = Q × R)|1:Write the given matrix A = [a1 a2]|2:Find the first orthogonal vector u1 = a1|3:Normalize the first vector q1 = u1 / ||u1|||4:Find the second orthogonal vector u2 = a2 - (q1^T × a2) × q1|5:Normalize the second vector q2 = u2 / ||u2|||6:Construct the Q matrix Q = [q1 q2]|7:Find the R matrix R = Q^T × A
 
-Step 3: Standardize or center the data.
 
-Formula:
-X_centered = X - Mean
-
-For standardization:
-Z = (X - Mean) / Standard Deviation
-
-Step 4: Calculate covariance matrix.
-
-Formula:
-Cov(X) = (1 / (n-1)) × X_centered^T × X_centered
-
-Step 5: Find eigenvalues and eigenvectors.
-
-Formula:
-|Cov(X) - λI| = 0
-
-Step 6: Sort eigenvalues in descending order.
-
-Largest eigenvalue = Maximum variance.
-
-Step 7: Select principal components.
-
-Choose eigenvectors corresponding to the largest eigenvalues.
-
-Step 8: Calculate transformed data.
-
-Formula:
-PCA Data = X_centered × Eigenvectors
+1. Hypotheses - H0 (Null Hypothesis): Usually contains equality (=). - H1 (Alternative Hypothesis):   - Two-tailed: μ ≠ μ₀   - Right-tailed: μ > μ₀   - Left-tailed: μ < μ₀ 2. Z-Test-When population standard deviation (σ) is known. Z = (x̄ − μ₀) / (σ / √n) 3. T-Test-When population standard deviation is unknown and sample standard deviation (s) is given. t = (x̄ − μ₀) / (s / √n) Degrees of freedom = n − 1 4. Significance Level (α):- 0.05 = 5%\0.01 = 1%\0.10 = 10% 5. Critical Values at α = 0.05 Test	Critical Value Two-tailed Z-test	±1.96 Right-tailed Z-test	+1.645 Left-tailed Z-test	−1.645 6. Decision Rules - Two-tailed: Reject H0 if Z < −1.96 or Z > +1.96. - Right-tailed: Reject H0 if Z > +1.645. - Left-tailed: Reject H0 if Z < −1.645. - Otherwise, fail to reject H0. 7. P-Value Rule - P-value ≤ α → Reject H0. - P-value > α → Fail to reject H0. 8. Steps to Solve a Question 1. Write given data. 2. Form H0 and H1. 3. Identify Z-test or T-test. 4. Apply the formula. 5. Calculate test statistic. 6. Find critical value. 7. Make the decision. 8. Write the conclusion. Remember: Reject H0 = Sufficient evidence for H1. Fail to reject H0 = Insufficient evidence for H1.
